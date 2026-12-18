@@ -588,22 +588,22 @@
       "watch": {
         "url": "https://bazaarlink.ai/free",
         "contains": [
-          "Free LLM API Start with free models"
+          "No credit: 10 RPM and 60 weighted units/day."
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-18",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://bazaarlink.ai/free",
-          "quote": "Free LLM API Start with free models · Shared limits apply Try 6 enabled free models.",
-          "checked": "2026-12-16"
+          "quote": "Free LLM API  Start with free models · Shared limits apply",
+          "checked": "2026-12-18"
         },
         {
           "url": "https://bazaarlink.ai/free",
           "quote": "No credit: 10 RPM and 60 weighted units/day.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-18"
         },
         {
           "url": "https://bazaarlink.ai/docs",
@@ -1769,19 +1769,19 @@
       "watch": {
         "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
         "contains": [
-          "Anonymous : 2 requests per minute"
+          "2 requests per minute, per IP and per model"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-18",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
           "quote": "Anonymous: 2 requests per minute, per IP and per model.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-18"
         },
         {
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
