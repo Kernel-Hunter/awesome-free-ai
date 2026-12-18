@@ -27,18 +27,18 @@ AWESOME FREE AI                           2026-12-18
  41  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
  21  Agent coding dan IDE                      $0.00
- 14  Pembuatan gambar                          $0.00
+ 15  Pembuatan gambar                          $0.00
  13  Pembuatan video                           $0.00
  11  Audio                                     $0.00
  10  Embeddings dan RAG                        $0.00
   5  GPU dan notebook                          $0.00
   6  Program kredit                            $0.00
  10  Jalankan model lokal                      $0.00
-  6  Agent dan otomasi                         $0.00
+  7  Agent dan otomasi                         $0.00
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-167  layanan, semuanya bersumber
+169  layanan, semuanya bersumber
 163  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 167 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 169 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -196,7 +196,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 13 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 15 layanan. 13 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -213,6 +213,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 1
 | [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-login AI image generator with no daily credit limits. | Unlimited images; no daily credit limits or restrictions | tanpa daftar | 2026-12-17 |
 | [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | belum diketahui | 2026-12-16 |
 | [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
+| [Images Upscale](https://yanstd888.github.io/awesome-free-ai/s/images-upscale/) | Browser AI image upscaler and enhancer with 2 free daily credits and no account required. | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | tanpa daftar | belum |
 | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | down |
 
 <a id="video"></a>
@@ -328,7 +329,7 @@ Tool gratis untuk menjalankan model terbuka di mesin sendiri. 10 layanan. 10 div
 
 ## Agent dan otomasi
 
-Builder open-source untuk agent dan alur kerja AI. 6 layanan. 6 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/agents/).
+Builder open-source untuk agent dan alur kerja AI. 7 layanan. 6 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/agents/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -338,6 +339,7 @@ Builder open-source untuk agent dan alur kerja AI. 6 layanan. 6 diverifikasi man
 | [Dify](https://yanstd888.github.io/awesome-free-ai/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Dify Open Source License | 2026-12-16 |
 | [Langflow](https://yanstd888.github.io/awesome-free-ai/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [n8n](https://yanstd888.github.io/awesome-free-ai/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
+| [Orkas](https://yanstd888.github.io/awesome-free-ai/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | belum |
 
 <a id="hosting"></a>
 
