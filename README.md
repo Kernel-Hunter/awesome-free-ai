@@ -22,7 +22,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 ## The receipt
 
 ```text
-AWESOME FREE AI                           2026-12-18
+AWESOME FREE AI                           2026-12-19
 ----------------------------------------------------
  63  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
@@ -457,4 +457,4 @@ Please do not abuse free tiers, or providers will remove them. Limits change oft
 
 Data: [CC0-1.0](data/LICENSE). Code: [MIT](LICENSE).
 
-<sub>Updated: 2026-12-18</sub>
+<sub>Updated: 2026-12-19</sub>
