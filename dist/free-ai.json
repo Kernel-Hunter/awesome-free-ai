@@ -2,7 +2,7 @@
   "name": "awesome-free-ai",
   "version": 1,
   "repo": "https://github.com/yanstd888/awesome-free-ai",
-  "site": "https://yanstd888.github.io/awesome-free-ai",
+  "site": "https://awesome-free-ai.yanstd.dev",
   "updated": "2026-12-19",
   "bot_checked_at": "2026-12-19T06:12:23.310Z",
   "counts": {
@@ -29,79 +29,79 @@
       "id": "llm-api",
       "title": "LLM APIs",
       "h1": "Free LLM APIs",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/llm-api/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/llm-api/"
     },
     {
       "id": "chat",
       "title": "Chat apps",
       "h1": "Free AI chat apps",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/chat/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/chat/"
     },
     {
       "id": "coding",
       "title": "Coding agents and IDEs",
       "h1": "Free AI coding agents and IDEs",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/coding/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/coding/"
     },
     {
       "id": "image",
       "title": "Image generation",
       "h1": "Free AI image generators",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/image/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/image/"
     },
     {
       "id": "video",
       "title": "Video generation",
       "h1": "Free AI video generators",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/video/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/video/"
     },
     {
       "id": "audio",
       "title": "Audio",
       "h1": "Free AI voice, speech and music tools",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/audio/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/audio/"
     },
     {
       "id": "embeddings-rag",
       "title": "Embeddings and RAG",
       "h1": "Free embedding APIs and vector databases",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/embeddings-rag/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/embeddings-rag/"
     },
     {
       "id": "gpu-notebooks",
       "title": "GPUs and notebooks",
       "h1": "Free GPUs and notebooks for AI",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/gpu-notebooks/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/gpu-notebooks/"
     },
     {
       "id": "credits",
       "title": "Credit programs",
       "h1": "Free AI credits for students and startups",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/credits/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/credits/"
     },
     {
       "id": "local",
       "title": "Run models locally",
       "h1": "Free tools to run AI models locally",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/local/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/local/"
     },
     {
       "id": "agents",
       "title": "Agents and automation",
       "h1": "Free AI agent and automation builders",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/agents/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/agents/"
     },
     {
       "id": "hosting",
       "title": "Host AI apps",
       "h1": "Free hosting for AI apps",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/hosting/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/hosting/"
     },
     {
       "id": "gateways",
       "title": "Gateways and routers",
       "h1": "Open-source LLM gateways and routers",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/c/gateways/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/c/gateways/"
     }
   ],
   "entries": [
@@ -186,7 +186,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.004Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/100milionseek/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/100milionseek/"
     },
     {
       "id": "ai-horde",
@@ -230,7 +230,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.034Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ai-horde/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ai-horde/"
     },
     {
       "id": "ai21",
@@ -277,7 +277,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.179Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ai21/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ai21/"
     },
     {
       "id": "aihubmix",
@@ -326,7 +326,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.255Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aihubmix/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/aihubmix/"
     },
     {
       "id": "aion-labs",
@@ -380,7 +380,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.299Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aion-labs/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/aion-labs/"
     },
     {
       "id": "alibaba-model-studio",
@@ -438,7 +438,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.360Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/"
     },
     {
       "id": "anyapi",
@@ -495,7 +495,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.568Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/anyapi/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/anyapi/"
     },
     {
       "id": "api-airforce",
@@ -548,7 +548,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.613Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/api-airforce/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/api-airforce/"
     },
     {
       "id": "axforge",
@@ -601,7 +601,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.733Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/axforge/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/axforge/"
     },
     {
       "id": "baseten",
@@ -648,7 +648,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.750Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/baseten/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/baseten/"
     },
     {
       "id": "bazaarlink",
@@ -711,7 +711,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.845Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bazaarlink/"
     },
     {
       "id": "blockrun",
@@ -761,7 +761,7 @@
       "data_use": "Free models are served on free tiers whose terms may let the host use prompts to improve its service",
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:34.921Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/blockrun/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/blockrun/"
     },
     {
       "id": "cerebras",
@@ -813,7 +813,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.035Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cerebras/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cerebras/"
     },
     {
       "id": "cheapllm",
@@ -862,7 +862,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.186Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cheapllm/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cheapllm/"
     },
     {
       "id": "clod",
@@ -905,7 +905,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.292Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/clod/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/clod/"
     },
     {
       "id": "cloudflare-workers-ai",
@@ -959,7 +959,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.384Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cloudflare-workers-ai/"
     },
     {
       "id": "cohere",
@@ -1013,7 +1013,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.508Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cohere/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cohere/"
     },
     {
       "id": "dahl-inference",
@@ -1062,7 +1062,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.852Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dahl-inference/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/dahl-inference/"
     },
     {
       "id": "fireworks-ai",
@@ -1105,7 +1105,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.878Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/fireworks-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/fireworks-ai/"
     },
     {
       "id": "free-ai",
@@ -1161,7 +1161,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:35.993Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/free-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/free-ai/"
     },
     {
       "id": "freeinference",
@@ -1210,7 +1210,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.052Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freeinference/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/freeinference/"
     },
     {
       "id": "freepi",
@@ -1283,7 +1283,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.277Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freepi/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/freepi/"
     },
     {
       "id": "gonka-broker",
@@ -1336,7 +1336,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.375Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/gonka-broker/"
     },
     {
       "id": "google-ai-studio",
@@ -1396,7 +1396,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.411Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/google-ai-studio/"
     },
     {
       "id": "grexlabs",
@@ -1463,7 +1463,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.604Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/grexlabs/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/grexlabs/"
     },
     {
       "id": "groq",
@@ -1516,7 +1516,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.916Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/groq/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/groq/"
     },
     {
       "id": "inference-net",
@@ -1563,7 +1563,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.943Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/inference-net/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/inference-net/"
     },
     {
       "id": "inpherio",
@@ -1621,7 +1621,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:36.990Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/inpherio/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/inpherio/"
     },
     {
       "id": "kilo-gateway",
@@ -1680,7 +1680,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.201Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kilo-gateway/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kilo-gateway/"
     },
     {
       "id": "kiosapi",
@@ -1747,7 +1747,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.222Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kiosapi/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kiosapi/"
     },
     {
       "id": "krafton-raon",
@@ -1791,7 +1791,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.229Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/krafton-raon/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/krafton-raon/"
     },
     {
       "id": "llm-kiwi",
@@ -1834,7 +1834,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.251Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llm-kiwi/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/llm-kiwi/"
     },
     {
       "id": "llmtr",
@@ -1883,7 +1883,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.356Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llmtr/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/llmtr/"
     },
     {
       "id": "merkium",
@@ -1932,7 +1932,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.373Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/merkium/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/merkium/"
     },
     {
       "id": "mixlayer",
@@ -1975,7 +1975,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.610Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mixlayer/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/mixlayer/"
     },
     {
       "id": "modelscope",
@@ -2028,7 +2028,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.628Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/modelscope/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/modelscope/"
     },
     {
       "id": "nebius",
@@ -2081,7 +2081,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.937Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nebius/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nebius/"
     },
     {
       "id": "nlp-cloud",
@@ -2124,7 +2124,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:37.991Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nlp-cloud/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nlp-cloud/"
     },
     {
       "id": "novai",
@@ -2173,7 +2173,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.007Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/novai/"
     },
     {
       "id": "novita",
@@ -2222,7 +2222,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.088Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novita/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/novita/"
     },
     {
       "id": "nvidia-nim",
@@ -2275,7 +2275,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.186Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nvidia-nim/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nvidia-nim/"
     },
     {
       "id": "opencode-zen",
@@ -2328,7 +2328,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.485Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/opencode-zen/"
     },
     {
       "id": "openrouter-free",
@@ -2383,7 +2383,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.587Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/openrouter-free/"
     },
     {
       "id": "opentyphoon",
@@ -2447,7 +2447,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.730Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opentyphoon/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/opentyphoon/"
     },
     {
       "id": "opper",
@@ -2490,7 +2490,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.828Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opper/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/opper/"
     },
     {
       "id": "orcarouter",
@@ -2541,7 +2541,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.838Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/orcarouter/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/orcarouter/"
     },
     {
       "id": "ovhcloud-ai-endpoints",
@@ -2593,7 +2593,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:38.921Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ovhcloud-ai-endpoints/"
     },
     {
       "id": "plugsky",
@@ -2657,7 +2657,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:39.184Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/plugsky/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/plugsky/"
     },
     {
       "id": "pollinations-text",
@@ -2703,7 +2703,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:39.259Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/pollinations-text/"
     },
     {
       "id": "regolo-ai",
@@ -2747,7 +2747,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:39.273Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/regolo-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/regolo-ai/"
     },
     {
       "id": "requesty",
@@ -2796,7 +2796,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:39.338Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/requesty/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/"
     },
     {
       "id": "routeway",
@@ -2845,7 +2845,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:39.407Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/routeway/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/routeway/"
     },
     {
       "id": "sambanova",
@@ -2900,7 +2900,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:39.660Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/sambanova/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sambanova/"
     },
     {
       "id": "scaleway-generative-apis",
@@ -2944,7 +2944,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:40.051Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/"
     },
     {
       "id": "sensenova",
@@ -2987,7 +2987,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:40.075Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/sensenova/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sensenova/"
     },
     {
       "id": "siliconflow",
@@ -3045,7 +3045,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:40.505Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/siliconflow/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/siliconflow/"
     },
     {
       "id": "supertoken",
@@ -3101,7 +3101,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:40.791Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supertoken/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/"
     },
     {
       "id": "together-ai",
@@ -3153,7 +3153,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:40.896Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/together-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/together-ai/"
     },
     {
       "id": "upstage",
@@ -3188,7 +3188,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:41.024Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/upstage/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/upstage/"
     },
     {
       "id": "vaaya",
@@ -3242,7 +3242,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:41.262Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vaaya/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/vaaya/"
     },
     {
       "id": "vercel-ai-gateway",
@@ -3294,7 +3294,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:41.749Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/"
     },
     {
       "id": "zhipu-bigmodel",
@@ -3341,7 +3341,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:41.974Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/"
     },
     {
       "id": "zro-moonmath",
@@ -3390,7 +3390,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:42.211Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zro-moonmath/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/zro-moonmath/"
     },
     {
       "id": "chatgpt",
@@ -3444,7 +3444,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.881Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatgpt/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/chatgpt/"
     },
     {
       "id": "claude",
@@ -3488,7 +3488,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.040Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/claude/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/claude/"
     },
     {
       "id": "deepseek-chat",
@@ -3521,7 +3521,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.053Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/deepseek-chat/"
     },
     {
       "id": "duck-ai",
@@ -3560,7 +3560,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.058Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/duck-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/duck-ai/"
     },
     {
       "id": "freebuff",
@@ -3620,7 +3620,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.070Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freebuff/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/freebuff/"
     },
     {
       "id": "grok",
@@ -3665,7 +3665,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.126Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/grok/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/grok/"
     },
     {
       "id": "jivam-ai",
@@ -3715,7 +3715,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.132Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/jivam-ai/"
     },
     {
       "id": "kimi",
@@ -3750,7 +3750,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.158Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kimi/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kimi/"
     },
     {
       "id": "lille",
@@ -3800,7 +3800,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.283Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lille/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/lille/"
     },
     {
       "id": "lmarena",
@@ -3834,7 +3834,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.328Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lmarena/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/lmarena/"
     },
     {
       "id": "meta-ai",
@@ -3877,7 +3877,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.381Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/meta-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/meta-ai/"
     },
     {
       "id": "microsoft-copilot",
@@ -3916,7 +3916,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.415Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/microsoft-copilot/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/microsoft-copilot/"
     },
     {
       "id": "le-chat",
@@ -3960,7 +3960,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.203Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/le-chat/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/le-chat/"
     },
     {
       "id": "perplexity",
@@ -4003,7 +4003,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.459Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/perplexity/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/perplexity/"
     },
     {
       "id": "poe",
@@ -4037,7 +4037,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.494Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/poe/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/poe/"
     },
     {
       "id": "qwen-chat",
@@ -4075,7 +4075,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.559Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/qwen-chat/"
     },
     {
       "id": "z-ai-chat",
@@ -4109,7 +4109,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.634Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/z-ai-chat/"
     },
     {
       "id": "gemini-app",
@@ -4152,7 +4152,7 @@
       ],
       "display_status": "down",
       "bot_checked_at": "2026-12-19T06:11:30.107Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-app/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/gemini-app/"
     },
     {
       "id": "aider",
@@ -4189,7 +4189,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.686Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aider/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/aider/"
     },
     {
       "id": "amazon-q-developer",
@@ -4228,7 +4228,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.833Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/amazon-q-developer/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/amazon-q-developer/"
     },
     {
       "id": "bolt-new",
@@ -4271,7 +4271,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:30.889Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bolt-new/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bolt-new/"
     },
     {
       "id": "cline",
@@ -4314,7 +4314,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.046Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cline/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cline/"
     },
     {
       "id": "continue",
@@ -4357,7 +4357,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.084Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/continue/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/continue/"
     },
     {
       "id": "github-copilot-free",
@@ -4396,7 +4396,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.178Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/github-copilot-free/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/github-copilot-free/"
     },
     {
       "id": "goose",
@@ -4429,7 +4429,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.255Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/goose/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/goose/"
     },
     {
       "id": "jules",
@@ -4467,7 +4467,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.367Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jules/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/jules/"
     },
     {
       "id": "kilo-code",
@@ -4510,7 +4510,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.420Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kilo-code/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kilo-code/"
     },
     {
       "id": "kiro",
@@ -4545,7 +4545,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.468Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kiro/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kiro/"
     },
     {
       "id": "lovable",
@@ -4583,7 +4583,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.489Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lovable/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/lovable/"
     },
     {
       "id": "mimo-code",
@@ -4618,7 +4618,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.508Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mimo-code/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/mimo-code/"
     },
     {
       "id": "opencode",
@@ -4657,7 +4657,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.517Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opencode/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/opencode/"
     },
     {
       "id": "openhands",
@@ -4696,7 +4696,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.524Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/openhands/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/openhands/"
     },
     {
       "id": "qoder",
@@ -4734,7 +4734,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.594Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qoder/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/qoder/"
     },
     {
       "id": "qwen-code",
@@ -4772,7 +4772,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.599Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen-code/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/qwen-code/"
     },
     {
       "id": "trae",
@@ -4810,7 +4810,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.618Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/trae/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/trae/"
     },
     {
       "id": "v0",
@@ -4850,7 +4850,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.620Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/v0/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/v0/"
     },
     {
       "id": "warp",
@@ -4888,7 +4888,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.764Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/warp/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/warp/"
     },
     {
       "id": "windsurf-free",
@@ -4928,7 +4928,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.894Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/windsurf-free/"
     },
     {
       "id": "a7s-builder",
@@ -4978,7 +4978,7 @@
       "notes": "Source code and local preview are free under the MIT license. Third-party Cloudflare hosting, AI model API, and payment processor fees apply separately based on the providers you choose.",
       "display_status": "unverified",
       "bot_checked_at": null,
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/a7s-builder/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/a7s-builder/"
     },
     {
       "id": "mel",
@@ -5022,7 +5022,7 @@
       ],
       "display_status": "unverified",
       "bot_checked_at": "2026-12-19T06:11:31.494Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mel/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/mel/"
     },
     {
       "id": "adobe-firefly",
@@ -5054,7 +5054,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.428Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-firefly/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/adobe-firefly/"
     },
     {
       "id": "canva-ai",
@@ -5090,7 +5090,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.447Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/canva-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/canva-ai/"
     },
     {
       "id": "chatgpt-images",
@@ -5122,7 +5122,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.500Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatgpt-images/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/chatgpt-images/"
     },
     {
       "id": "comfyui",
@@ -5153,7 +5153,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.505Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/comfyui/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/comfyui/"
     },
     {
       "id": "craiyon",
@@ -5187,7 +5187,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.533Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/craiyon/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/craiyon/"
     },
     {
       "id": "dreamina-image",
@@ -5218,7 +5218,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.564Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dreamina-image/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/dreamina-image/"
     },
     {
       "id": "flux-open",
@@ -5254,7 +5254,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.570Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/flux-open/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/flux-open/"
     },
     {
       "id": "krea-image",
@@ -5282,7 +5282,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.694Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/krea-image/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/krea-image/"
     },
     {
       "id": "leonardo",
@@ -5314,7 +5314,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.878Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/leonardo/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/leonardo/"
     },
     {
       "id": "microsoft-designer",
@@ -5347,7 +5347,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.880Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/microsoft-designer/"
     },
     {
       "id": "perchance",
@@ -5392,7 +5392,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.903Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/perchance/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/perchance/"
     },
     {
       "id": "photoroom-api",
@@ -5435,7 +5435,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.914Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/photoroom-api/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/photoroom-api/"
     },
     {
       "id": "pollinations-image",
@@ -5474,7 +5474,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.925Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/pollinations-image/"
     },
     {
       "id": "runware",
@@ -5517,7 +5517,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.945Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/runware/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/runware/"
     },
     {
       "id": "z-image",
@@ -5549,7 +5549,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.949Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-image/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/z-image/"
     },
     {
       "id": "images-upscale",
@@ -5609,7 +5609,7 @@
       ],
       "display_status": "unverified",
       "bot_checked_at": "2026-12-19T06:11:33.651Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/images-upscale/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/images-upscale/"
     },
     {
       "id": "gemini-image",
@@ -5651,7 +5651,7 @@
       ],
       "display_status": "down",
       "bot_checked_at": "2026-12-19T06:11:33.635Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-image/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/gemini-image/"
     },
     {
       "id": "adobe-express-video",
@@ -5684,7 +5684,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.651Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-express-video/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/adobe-express-video/"
     },
     {
       "id": "dreamina-video",
@@ -5715,7 +5715,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.705Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dreamina-video/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/dreamina-video/"
     },
     {
       "id": "google-flow",
@@ -5746,7 +5746,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.707Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-flow/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/google-flow/"
     },
     {
       "id": "hailuo",
@@ -5779,7 +5779,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.916Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hailuo/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/hailuo/"
     },
     {
       "id": "kling",
@@ -5812,7 +5812,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.918Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kling/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kling/"
     },
     {
       "id": "ltx-video",
@@ -5849,7 +5849,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.968Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ltx-video/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ltx-video/"
     },
     {
       "id": "magic-hour",
@@ -5890,7 +5890,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:44.017Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/magic-hour/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/magic-hour/"
     },
     {
       "id": "pika",
@@ -5927,7 +5927,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:44.202Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pika/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/pika/"
     },
     {
       "id": "pixverse",
@@ -5964,7 +5964,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:44.337Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pixverse/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/pixverse/"
     },
     {
       "id": "runway",
@@ -6001,7 +6001,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:44.450Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/runway/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/runway/"
     },
     {
       "id": "vidu",
@@ -6038,7 +6038,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:44.509Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vidu/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/vidu/"
     },
     {
       "id": "wan-video",
@@ -6069,7 +6069,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:44.590Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/wan-video/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/wan-video/"
     },
     {
       "id": "marly-studio",
@@ -6125,7 +6125,7 @@
       ],
       "display_status": "unverified",
       "bot_checked_at": "2026-12-19T06:11:44.113Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/marly-studio/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/marly-studio/"
     },
     {
       "id": "assemblyai",
@@ -6168,7 +6168,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.349Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/assemblyai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/assemblyai/"
     },
     {
       "id": "cartesia",
@@ -6212,7 +6212,7 @@
       "commercial_use": false,
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.361Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cartesia/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cartesia/"
     },
     {
       "id": "chatterbox",
@@ -6244,7 +6244,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.379Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatterbox/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/chatterbox/"
     },
     {
       "id": "deepgram",
@@ -6287,7 +6287,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.389Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepgram/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/deepgram/"
     },
     {
       "id": "elevenlabs",
@@ -6326,7 +6326,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.413Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/elevenlabs/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/elevenlabs/"
     },
     {
       "id": "faster-whisper",
@@ -6358,7 +6358,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.507Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/faster-whisper/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/faster-whisper/"
     },
     {
       "id": "fish-audio",
@@ -6388,7 +6388,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.532Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/fish-audio/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/fish-audio/"
     },
     {
       "id": "gladia",
@@ -6431,7 +6431,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.560Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gladia/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/gladia/"
     },
     {
       "id": "google-flow-music",
@@ -6464,7 +6464,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.609Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-flow-music/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/google-flow-music/"
     },
     {
       "id": "neutts",
@@ -6495,7 +6495,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.617Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/neutts/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/neutts/"
     },
     {
       "id": "orpheus-tts",
@@ -6526,7 +6526,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.628Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/orpheus-tts/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/orpheus-tts/"
     },
     {
       "id": "qwen3-tts",
@@ -6558,7 +6558,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.674Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen3-tts/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/qwen3-tts/"
     },
     {
       "id": "speechmatics",
@@ -6601,7 +6601,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.702Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/speechmatics/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/speechmatics/"
     },
     {
       "id": "suno",
@@ -6636,7 +6636,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.717Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/suno/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/suno/"
     },
     {
       "id": "ttsmaker",
@@ -6665,7 +6665,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.718Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ttsmaker/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ttsmaker/"
     },
     {
       "id": "whisper",
@@ -6697,7 +6697,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.796Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/whisper/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/whisper/"
     },
     {
       "id": "chroma",
@@ -6727,7 +6727,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.190Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chroma/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/chroma/"
     },
     {
       "id": "gemini-embedding",
@@ -6761,7 +6761,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.227Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gemini-embedding/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/gemini-embedding/"
     },
     {
       "id": "jina-embeddings",
@@ -6788,7 +6788,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.258Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jina-embeddings/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/jina-embeddings/"
     },
     {
       "id": "mixedbread",
@@ -6831,7 +6831,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.337Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mixedbread/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/mixedbread/"
     },
     {
       "id": "mongodb-atlas",
@@ -6863,7 +6863,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.343Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mongodb-atlas/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/mongodb-atlas/"
     },
     {
       "id": "nomic-embed",
@@ -6893,7 +6893,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.370Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nomic-embed/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nomic-embed/"
     },
     {
       "id": "pinecone",
@@ -6920,7 +6920,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.390Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pinecone/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/pinecone/"
     },
     {
       "id": "qdrant-cloud",
@@ -6947,7 +6947,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.555Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qdrant-cloud/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/qdrant-cloud/"
     },
     {
       "id": "supabase-pgvector",
@@ -6979,7 +6979,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.561Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supabase-pgvector/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/supabase-pgvector/"
     },
     {
       "id": "upstash-vector",
@@ -7027,7 +7027,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.611Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/upstash-vector/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/upstash-vector/"
     },
     {
       "id": "voyage-ai",
@@ -7054,7 +7054,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.639Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/voyage-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/voyage-ai/"
     },
     {
       "id": "zilliz-cloud",
@@ -7081,7 +7081,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.660Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zilliz-cloud/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/"
     },
     {
       "id": "google-colab",
@@ -7109,7 +7109,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.044Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-colab/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/google-colab/"
     },
     {
       "id": "hf-zerogpu",
@@ -7142,7 +7142,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.061Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hf-zerogpu/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/hf-zerogpu/"
     },
     {
       "id": "kaggle-notebooks",
@@ -7184,7 +7184,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.063Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kaggle-notebooks/"
     },
     {
       "id": "lightning-ai",
@@ -7217,7 +7217,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.071Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/lightning-ai/"
     },
     {
       "id": "modal",
@@ -7260,7 +7260,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.193Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/modal/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/modal/"
     },
     {
       "id": "aws-activate",
@@ -7295,7 +7295,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.975Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aws-activate/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/aws-activate/"
     },
     {
       "id": "cloudflare-startups",
@@ -7330,7 +7330,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:31.977Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cloudflare-startups/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cloudflare-startups/"
     },
     {
       "id": "github-student-pack",
@@ -7365,7 +7365,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.034Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/github-student-pack/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/github-student-pack/"
     },
     {
       "id": "google-for-startups-cloud",
@@ -7400,7 +7400,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.073Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-for-startups-cloud/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/google-for-startups-cloud/"
     },
     {
       "id": "microsoft-for-startups",
@@ -7435,7 +7435,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.160Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/microsoft-for-startups/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/microsoft-for-startups/"
     },
     {
       "id": "nvidia-inception",
@@ -7470,7 +7470,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.176Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nvidia-inception/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nvidia-inception/"
     },
     {
       "id": "anythingllm",
@@ -7506,7 +7506,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:42.277Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/anythingllm/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/anythingllm/"
     },
     {
       "id": "jan",
@@ -7548,7 +7548,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:42.399Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jan/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/jan/"
     },
     {
       "id": "koboldcpp",
@@ -7584,7 +7584,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:42.404Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/koboldcpp/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/koboldcpp/"
     },
     {
       "id": "librechat",
@@ -7620,7 +7620,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:42.779Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/librechat/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/librechat/"
     },
     {
       "id": "llama-cpp",
@@ -7656,7 +7656,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:42.827Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llama-cpp/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/llama-cpp/"
     },
     {
       "id": "llamafile",
@@ -7698,7 +7698,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:42.878Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llamafile/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/llamafile/"
     },
     {
       "id": "lm-studio",
@@ -7736,7 +7736,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.298Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lm-studio/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/lm-studio/"
     },
     {
       "id": "ollama",
@@ -7778,7 +7778,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.511Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ollama/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ollama/"
     },
     {
       "id": "open-webui",
@@ -7820,7 +7820,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.528Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/open-webui/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/open-webui/"
     },
     {
       "id": "vllm",
@@ -7856,7 +7856,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:43.565Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vllm/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/vllm/"
     },
     {
       "id": "activepieces",
@@ -7893,7 +7893,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.827Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/activepieces/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/activepieces/"
     },
     {
       "id": "apify",
@@ -7936,7 +7936,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.857Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/apify/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/apify/"
     },
     {
       "id": "brave-search-api",
@@ -7979,7 +7979,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.858Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/brave-search-api/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/brave-search-api/"
     },
     {
       "id": "browser-use",
@@ -8010,7 +8010,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.858Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/browser-use/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/browser-use/"
     },
     {
       "id": "browserbase",
@@ -8059,7 +8059,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.859Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/browserbase/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/browserbase/"
     },
     {
       "id": "crewai",
@@ -8090,7 +8090,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.860Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/crewai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/crewai/"
     },
     {
       "id": "dify",
@@ -8127,7 +8127,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.861Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dify/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/dify/"
     },
     {
       "id": "exa",
@@ -8170,7 +8170,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.861Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/exa/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/exa/"
     },
     {
       "id": "firecrawl",
@@ -8218,7 +8218,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:28.995Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/firecrawl/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/firecrawl/"
     },
     {
       "id": "langflow",
@@ -8249,7 +8249,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.027Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/langflow/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/langflow/"
     },
     {
       "id": "linkup",
@@ -8292,7 +8292,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.048Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/linkup/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/linkup/"
     },
     {
       "id": "n8n",
@@ -8329,7 +8329,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.072Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/n8n/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/n8n/"
     },
     {
       "id": "ocr-space",
@@ -8377,7 +8377,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.098Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ocr-space/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ocr-space/"
     },
     {
       "id": "parallel-ai",
@@ -8420,7 +8420,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.209Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/parallel-ai/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/parallel-ai/"
     },
     {
       "id": "tavily",
@@ -8463,7 +8463,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:29.240Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/tavily/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/tavily/"
     },
     {
       "id": "orkas",
@@ -8499,7 +8499,7 @@
       "notes": "The open-source desktop edition is free. Model access and usage charges depend on the configured provider.",
       "display_status": "unverified",
       "bot_checked_at": "2026-12-19T06:11:29.125Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/orkas/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/orkas/"
     },
     {
       "id": "cloudflare-workers",
@@ -8526,7 +8526,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.237Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cloudflare-workers/"
     },
     {
       "id": "deno-deploy",
@@ -8559,7 +8559,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.253Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deno-deploy/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/deno-deploy/"
     },
     {
       "id": "hf-spaces",
@@ -8586,7 +8586,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.306Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hf-spaces/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/hf-spaces/"
     },
     {
       "id": "netlify-free",
@@ -8618,7 +8618,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.318Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/netlify-free/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/netlify-free/"
     },
     {
       "id": "streamlit-cloud",
@@ -8650,7 +8650,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.408Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/streamlit-cloud/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/streamlit-cloud/"
     },
     {
       "id": "vercel-hobby",
@@ -8677,7 +8677,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.421Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vercel-hobby/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/vercel-hobby/"
     },
     {
       "id": "9routerx",
@@ -8708,7 +8708,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.661Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/9routerx/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/9routerx/"
     },
     {
       "id": "bifrost",
@@ -8738,7 +8738,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.679Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bifrost/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bifrost/"
     },
     {
       "id": "freellmapi",
@@ -8768,7 +8768,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.706Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freellmapi/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/freellmapi/"
     },
     {
       "id": "litellm",
@@ -8798,7 +8798,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.730Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/litellm/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/litellm/"
     },
     {
       "id": "omniroute",
@@ -8835,7 +8835,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:32.768Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/omniroute/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/omniroute/"
     },
     {
       "id": "portkey-gateway",
@@ -8865,7 +8865,7 @@
       ],
       "display_status": "active",
       "bot_checked_at": "2026-12-19T06:11:33.034Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/portkey-gateway/"
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/portkey-gateway/"
     }
   ],
   "graveyard": [
