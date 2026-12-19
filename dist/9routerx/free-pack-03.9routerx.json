@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "prov": "openai-compatible-chat-plugsky",
+      "url": "https://api.plugsky.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "plugsky",
+      "name": "Plugsky",
+      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-requesty",
+      "url": "https://router.requesty.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "requesty",
+      "name": "Requesty",
+      "note": "Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: Not published; daily request limit per organization; no token charges. Signup: https://requesty.a",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-routeway",
+      "url": "https://api.routeway.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "routeway",
+      "name": "Routeway",
+      "note": "Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. Limits: 20 requests/minute and 200 requests/day on ':free' models. Signup: https://routeway.ai/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-supertoken",
+      "url": "https://std.ai.id/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "supertoken",
+      "name": "SuperToken",
+      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 250,000,000 tokens/day shared across all free-tier users. Signup: https://std.ai.id",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-vaaya",
+      "url": "https://vaaya.ai/api/llm/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "vaaya",
+      "name": "Vaaya",
+      "note": "Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Signup: https://vaaya.ai/free-llm-api/key",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    }
+  ]
+}
