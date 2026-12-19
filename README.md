@@ -112,7 +112,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/) | Trial API key for Command, Embed and Rerank models. | 1,000 API calls/month | not stated | own format | built in | 2026-12-16 |
 | [Dahl Inference](https://yanstd888.github.io/awesome-free-ai/s/dahl-inference/) | First 100 million tokens are free, no card required; then usage is paid. | 100M tokens one-time; no card | no card | OpenAI format | import file | 2026-12-18 |
 | [Fireworks AI](https://yanstd888.github.io/awesome-free-ai/s/fireworks-ai/) | New accounts get a one-time $1 starter credit; a payment method is needed after it runs out. | $1 one-time starter credit | not stated |  |  | 2026-12-18 |
-| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | OpenAI-compatible API with a free daily token pool on self-hosted models. | Free: 30K tokens/day; monthly request cap depends on plan | not stated | OpenAI format | import file | 2026-12-17 |
+| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | OpenAI-compatible API with a free daily token pool on self-hosted models. | Free: 30K tokens/day; monthly request cap depends on plan | no card | OpenAI format | import file | 2026-12-19 |
 | [FreeInference](https://yanstd888.github.io/awesome-free-ai/s/freeinference/) | OpenAI- and Anthropic-compatible API free for research and education, no card required. | Not published; generous quota for research and prototyping | no card | OpenAI format | import file | 2026-12-18 |
 | [Freepi](https://yanstd888.github.io/awesome-free-ai/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | no card | OpenAI format | built in | 2026-12-16 |
 | [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | Monthly free tier of at least 1M tokens across open models, renewed each calendar month. | At least 1M tokens/month, renewed monthly | no card | OpenAI format | import file | 2026-12-16 |
@@ -145,7 +145,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [Regolo.ai](https://yanstd888.github.io/awesome-free-ai/s/regolo-ai/) | 30-day free trial with 1M tokens/day, all core models and no credit card. | 30 days; 1M tokens/day; stricter rate limits; no card | no card |  |  | 2026-12-18 |
 | [Requesty](https://yanstd888.github.io/awesome-free-ai/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | Not published; daily request limit per organization; no token charges | not stated | OpenAI format | import file | 2026-12-18 |
 | [Routeway](https://yanstd888.github.io/awesome-free-ai/s/routeway/) | Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. | 20 requests/minute and 200 requests/day on ':free' models | not stated | OpenAI format | import file | 2026-12-18 |
-| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Free-tier API access to open models with daily rate limits. | 60 RPM, 12,000 RPD per model (Free Tier) | no card | OpenAI format | built in | 2026-12-17 |
+| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Free-tier API access to open models with daily rate limits. | 60 RPM, 12,000 RPD per model (Free Tier) | no card | OpenAI format | built in | 2026-12-19 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | Free token allowance on hosted open models in Europe. | 1,000,000 tokens for new customers | not stated | OpenAI format | built in | 2026-12-16 |
 | [SenseNova](https://yanstd888.github.io/awesome-free-ai/s/sensenova/) | SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | not stated |  |  | 2026-12-18 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | no card | OpenAI format | built in | 2026-12-16 |
@@ -261,7 +261,7 @@ Daily or monthly free video credits, one-time trials, and open models. 13 servic
 | [Runway](https://yanstd888.github.io/awesome-free-ai/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | no card | 2026-12-16 |
 | [Vidu](https://yanstd888.github.io/awesome-free-ai/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | not stated | 2026-12-16 |
 | [Wan 2.2](https://yanstd888.github.io/awesome-free-ai/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | not published |  | 2026-12-16 |
-| [Marly Studio](https://yanstd888.github.io/awesome-free-ai/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | 4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap | no signup | not yet |
+| [Marly Studio](https://yanstd888.github.io/awesome-free-ai/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap | no signup | not yet |
 
 <a id="audio"></a>
 
@@ -321,7 +321,7 @@ Free GPU time to run your own code. 5 services. 5 verified by a person. [Compare
 | [Hugging Face ZeroGPU Spaces](https://yanstd888.github.io/awesome-free-ai/s/hf-zerogpu/) | Short GPU bursts for inference demos in Spaces. | Free account: 5 minutes daily GPU quota; up to 2 ZeroGPU Spaces | no card | 2026-12-16 |
 | [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/) | Weekly free GPU quota for notebooks; a Kaggle account is required. | 30 GPU hours/week (quota resets weekly); 12 hours per session | not stated | 2026-12-16 |
 | [Lightning AI Studio](https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/) | Free Studio with 4-hour restarts; GPUs are pay-as-you-go. | 1 free Studio with 4-hour restarts; 50GB storage; GPUs pay-as-you-go | no card | 2026-12-16 |
-| [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month free credits; 1 TiB/month free network egress | not stated | 2026-12-16 |
+| [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month included compute on Starter; volumes up to 1 TiB free | not stated | 2026-12-19 |
 
 <a id="credits"></a>
 
