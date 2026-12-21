@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-21
  91  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  24  Coding agents and IDEs                    $0.00
- 18  Image generation                          $0.00
+ 19  Image generation                          $0.00
  13  Video generation                          $0.00
  19  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-21
   6  Host AI apps                              $0.00
   7  Gateways and routers                      $0.00
 ----------------------------------------------------
-257  项服务，均有来源
+258  项服务，均有来源
 249  已人工核验
 合计                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-21
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 257 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 258 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -249,7 +249,7 @@ npm install -g 9routerx && 9routerx
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 18 项服务，16 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 19 项服务，16 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -270,6 +270,7 @@ npm install -g 9routerx && 9routerx
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | 未说明 | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
 | [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | 在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。 | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | 无需注册 | 尚未 |
+| [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | 无需银行卡 | 尚未 |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |
 
 <a id="video"></a>

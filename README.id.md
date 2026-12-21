@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-21
  91  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
  24  Agent coding dan IDE                      $0.00
- 18  Pembuatan gambar                          $0.00
+ 19  Pembuatan gambar                          $0.00
  13  Pembuatan video                           $0.00
  19  Audio                                     $0.00
  15  Embeddings dan RAG                        $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-21
   6  Hosting aplikasi AI                       $0.00
   7  Gateway dan router                        $0.00
 ----------------------------------------------------
-257  layanan, semuanya bersumber
+258  layanan, semuanya bersumber
 249  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 257 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 258 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -249,7 +249,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 18 layanan. 16 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 19 layanan. 16 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -270,6 +270,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 18 layanan. 1
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | belum diketahui | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
 | [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | Browser AI image upscaler and enhancer with 2 free daily credits and no account required. | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | tanpa daftar | belum |
+| [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | tanpa kartu | belum |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | down |
 
 <a id="video"></a>

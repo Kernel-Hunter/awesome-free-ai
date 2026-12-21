@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 257 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-21.
+> Curated, machine-readable list of free AI services: 258 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-21.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -167,6 +167,7 @@
 - [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/): Image and video moderation API with 2,000 free operations every month. Limits: Free: 2,000 operations/month, max 500/day. Verified 2026-12-19.
 - [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/): Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. Verified 2026-12-16.
 - [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/): Browser AI image upscaler and enhancer with 2 free daily credits and no account required. Limits: 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file). Not verified yet.
+- [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/): Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. Limits: 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up. Not verified yet.
 - [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/): Image generation and editing in the free Gemini app. Limits: Up to four images with a single prompt. Not verified yet.
 
 ## Free AI video generators
