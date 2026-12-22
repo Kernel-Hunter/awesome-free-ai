@@ -22,7 +22,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 ## The receipt
 
 ```text
-AWESOME FREE AI                           2026-12-21
+AWESOME FREE AI                           2026-12-22
 ----------------------------------------------------
  91  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
@@ -269,9 +269,9 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | not stated | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | not stated | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | not published |  | 2026-12-16 |
-| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | Browser AI image upscaler and enhancer with 2 free daily credits and no account required. | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | no signup | not yet |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | no card | not yet |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | not stated | down |
+| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | Browser AI image upscaler and enhancer with 2 free daily credits and no account required. | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | no signup | down |
 
 <a id="video"></a>
 
@@ -506,4 +506,4 @@ Please do not abuse free tiers, or providers will remove them. Limits change oft
 
 Data: [CC0-1.0](data/LICENSE). Code: [MIT](LICENSE).
 
-<sub>Updated: 2026-12-21</sub>
+<sub>Updated: 2026-12-22</sub>

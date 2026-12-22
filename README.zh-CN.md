@@ -22,7 +22,7 @@
 ## 收据
 
 ```text
-AWESOME FREE AI                           2026-12-21
+AWESOME FREE AI                           2026-12-22
 ----------------------------------------------------
  91  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
@@ -269,9 +269,9 @@ npm install -g 9routerx && 9routerx
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | 未说明 | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | 未说明 | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
-| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | 在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。 | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | 无需注册 | 尚未 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | 无需银行卡 | 尚未 |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |
+| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | 在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。 | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | 无需注册 | 不可用 |
 
 <a id="video"></a>
 
@@ -506,4 +506,4 @@ npm install -g 9routerx && 9routerx
 
 数据：[CC0-1.0](data/LICENSE)。代码：[MIT](LICENSE)。
 
-<sub>更新于: 2026-12-21</sub>
+<sub>更新于: 2026-12-22</sub>
