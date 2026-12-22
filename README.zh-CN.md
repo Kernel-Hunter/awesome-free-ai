@@ -28,8 +28,8 @@ AWESOME FREE AI                           2026-12-22
  18  Chat apps                                 $0.00
  24  Coding agents and IDEs                    $0.00
  18  Image generation                          $0.00
- 13  Video generation                          $0.00
- 19  Audio                                     $0.00
+ 14  Video generation                          $0.00
+ 20  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
   6  GPUs and notebooks                        $0.00
   7  Credit programs                           $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-22
   6  Host AI apps                              $0.00
   7  Gateways and routers                      $0.00
 ----------------------------------------------------
-258  项服务，均有来源
+260  项服务，均有来源
 250  已人工核验
 合计                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-22
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 258 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 260 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -277,7 +277,7 @@ npm install -g 9routerx && 9routerx
 
 ## 视频生成
 
-每日或每月免费视频额度、一次性试用和开源模型。 13 项服务，12 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
+每日或每月免费视频额度、一次性试用和开源模型。 14 项服务，12 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -293,13 +293,14 @@ npm install -g 9routerx && 9routerx
 | [Runway](https://awesome-free-ai.yanstd.dev/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | 无需银行卡 | 2026-12-16 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | 未说明 | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | 未公布 |  | 2026-12-16 |
+| [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/) | 浏览器端 AI 视频切片工具，支持 YouTube、Twitch 录播与本地上传生成带字幕 9:16 竖屏短片，提供免登录预览与新账号 15 分钟免费额度。 | Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available | 无需银行卡 | 尚未 |
 | [Marly Studio](https://awesome-free-ai.yanstd.dev/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap | 无需注册 | 尚未 |
 
 <a id="audio"></a>
 
 ## 音频
 
-文本转语音、语音转文本、声音与音乐。 19 项服务，19 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/audio/).
+文本转语音、语音转文本、声音与音乐。 20 项服务，19 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -322,6 +323,7 @@ npm install -g 9routerx && 9routerx
 | [Suno](https://awesome-free-ai.yanstd.dev/s/suno/) | Daily free credits for full songs with vocals; downloads are capped and non-commercial. | 50 song credits/day | 未说明 | 2026-12-16 |
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | 未说明 | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | 未公布 |  | 2026-12-16 |
+| [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | 未公布 |  | 尚未 |
 
 <a id="embeddings-rag"></a>
 

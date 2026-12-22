@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 258 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
+> Curated, machine-readable list of free AI services: 260 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -184,6 +184,7 @@
 - [Runway](https://awesome-free-ai.yanstd.dev/s/runway/): One-time 125 free credits that do not expire; no credit card required. Limits: 125 one-time credits. Verified 2026-12-16.
 - [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/): Free plan plus credit-based AI video generation. Limits: Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec. Verified 2026-12-16.
 - [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/): Open-weight video model; free to self-host on a capable GPU. Verified 2026-12-16.
+- [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/): Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes. Limits: Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available. Not verified yet.
 - [Marly Studio](https://awesome-free-ai.yanstd.dev/s/marly-studio/): Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. Limits: Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap. Not verified yet.
 
 ## Free AI voice, speech and music tools
@@ -207,6 +208,7 @@
 - [Suno](https://awesome-free-ai.yanstd.dev/s/suno/): Daily free credits for full songs with vocals; downloads are capped and non-commercial. Limits: 50 song credits/day. Verified 2026-12-16.
 - [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/): Free online text-to-speech tool with a weekly character allowance. Limits: 20,000 characters per week; some voices are unlimited. Verified 2026-12-16.
 - [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/): Open-source speech recognition model to run locally. Verified 2026-12-16.
+- [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/): Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. Not verified yet.
 
 ## Free embedding APIs and vector databases
 
