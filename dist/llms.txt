@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 291 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-23.
+> Curated, machine-readable list of free AI services: 292 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-23.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -335,3 +335,4 @@
 - [Manifest](https://awesome-free-ai.yanstd.dev/s/manifest/): Open-source, self-hosted LLM gateway with 700+ models behind one endpoint. Verified 2026-12-22.
 - [OmniRoute](https://awesome-free-ai.yanstd.dev/s/omniroute/): Full-stack AI gateway with a large provider catalog, many of them free. Verified 2026-12-16.
 - [Portkey AI Gateway](https://awesome-free-ai.yanstd.dev/s/portkey-gateway/): Open-source routing and guardrails gateway. Verified 2026-12-16.
+- [ai-panel](https://awesome-free-ai.yanstd.dev/s/ai-panel/): Open-source, self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing. Not verified yet.

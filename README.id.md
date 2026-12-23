@@ -36,9 +36,9 @@ AWESOME FREE AI                           2026-12-23
  11  Jalankan model lokal                      $0.00
  23  Agent dan otomasi                         $0.00
   7  Hosting aplikasi AI                       $0.00
-  8  Gateway dan router                        $0.00
+  9  Gateway dan router                        $0.00
 ----------------------------------------------------
-291  layanan, semuanya bersumber
+292  layanan, semuanya bersumber
 280  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 291 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 292 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -480,7 +480,7 @@ Tempat gratis untuk deploy demo AI dan aplikasi kecil. 7 layanan. 7 diverifikasi
 
 ## Gateway dan router
 
-Tool open-source yang menggabungkan free tier di balik satu endpoint. Urut abjad. 8 layanan. 8 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/gateways/).
+Tool open-source yang menggabungkan free tier di balik satu endpoint. Urut abjad. 9 layanan. 8 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/gateways/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -492,6 +492,7 @@ Tool open-source yang menggabungkan free tier di balik satu endpoint. Urut abjad
 | [Manifest](https://awesome-free-ai.yanstd.dev/s/manifest/) | Open-source, self-hosted LLM gateway with 700+ models behind one endpoint. | MIT | 2026-12-22 |
 | [OmniRoute](https://awesome-free-ai.yanstd.dev/s/omniroute/) | Full-stack AI gateway with a large provider catalog, many of them free. | MIT | 2026-12-16 |
 | [Portkey AI Gateway](https://awesome-free-ai.yanstd.dev/s/portkey-gateway/) | Open-source routing and guardrails gateway. | MIT | 2026-12-16 |
+| [ai-panel](https://awesome-free-ai.yanstd.dev/s/ai-panel/) | Open-source, self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing. | MIT | belum |
 
 <a id="graveyard"></a>
 

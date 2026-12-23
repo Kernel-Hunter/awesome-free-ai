@@ -6,7 +6,7 @@
   "updated": "2026-12-23",
   "bot_checked_at": "2026-12-23T07:14:05.253Z",
   "counts": {
-    "total": 291,
+    "total": 292,
     "verified": 280,
     "by_category": {
       "llm-api": 96,
@@ -21,7 +21,7 @@
       "local": 11,
       "agents": 23,
       "hosting": 7,
-      "gateways": 8
+      "gateways": 9
     }
   },
   "categories": [
@@ -12054,7 +12054,7 @@
       "url": "https://xfeedapi.com/",
       "signup_url": "https://xfeedapi.com/sign-up",
       "summary": "Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days.",
-      "free_type": "credits",
+      "free_type": "trial",
       "limits": "5,000 trial credits for 14 days; 0.2 QPS, 1 concurrent; search 5 calls/day; first page only",
       "access": [
         "api"
@@ -12080,10 +12080,10 @@
       "added": "2026-12-20",
       "evidence": [
         {
-          "url": "https://xfeedapi.com/pricing",
-          "quote": "Get 5,000 credits for 14 days. No credit card required.",
+          "url": "https://xfeedapi.com/terms",
+          "quote": "Free Trial accounts receive 5,000 credits valid for 14 days with no credit card required (including 5 search calls/day; cursor pagination requires a paid pack).",
           "note": "Free trial allowance.",
-          "checked": "2026-12-20"
+          "checked": "2026-12-23"
         },
         {
           "url": "https://xfeedapi.com/pricing",
@@ -12646,6 +12646,39 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-23T07:13:16.572Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/portkey-gateway/"
+    },
+    {
+      "id": "ai-panel",
+      "name": "ai-panel",
+      "category": "gateways",
+      "url": "https://github.com/ai-dashboad/ai-panel",
+      "summary": "Open-source, self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing.",
+      "free_type": "open-source",
+      "access": [
+        "self-host"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/ai-dashboad/ai-panel"
+      },
+      "api": {
+        "openai_compatible": true
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-23",
+      "evidence": [
+        {
+          "url": "https://github.com/ai-dashboad/ai-panel/blob/main/LICENSE",
+          "quote": "MIT License",
+          "checked": "2026-12-23"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ai-panel/"
     }
   ],
   "graveyard": [

@@ -36,9 +36,9 @@ AWESOME FREE AI                           2026-12-23
  11  Run models locally                        $0.00
  23  Agents and automation                     $0.00
   7  Host AI apps                              $0.00
-  8  Gateways and routers                      $0.00
+  9  Gateways and routers                      $0.00
 ----------------------------------------------------
-291  services, each with a source
+292  services, each with a source
 280  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 291 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 292 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -480,7 +480,7 @@ Free places to deploy AI demos and small apps. 7 services. 7 verified by a perso
 
 ## Gateways and routers
 
-Open-source tools that combine free tiers behind one endpoint. Listed alphabetically. 8 services. 8 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/gateways/).
+Open-source tools that combine free tiers behind one endpoint. Listed alphabetically. 9 services. 8 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/gateways/).
 
 | Service | What's free | License | Checked |
 | --- | --- | --- | --- |
@@ -492,6 +492,7 @@ Open-source tools that combine free tiers behind one endpoint. Listed alphabetic
 | [Manifest](https://awesome-free-ai.yanstd.dev/s/manifest/) | Open-source, self-hosted LLM gateway with 700+ models behind one endpoint. | MIT | 2026-12-22 |
 | [OmniRoute](https://awesome-free-ai.yanstd.dev/s/omniroute/) | Full-stack AI gateway with a large provider catalog, many of them free. | MIT | 2026-12-16 |
 | [Portkey AI Gateway](https://awesome-free-ai.yanstd.dev/s/portkey-gateway/) | Open-source routing and guardrails gateway. | MIT | 2026-12-16 |
+| [ai-panel](https://awesome-free-ai.yanstd.dev/s/ai-panel/) | Open-source, self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing. | MIT | not yet |
 
 <a id="graveyard"></a>
 

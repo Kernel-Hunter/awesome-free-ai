@@ -36,9 +36,9 @@ AWESOME FREE AI                           2026-12-23
  11  Run models locally                        $0.00
  23  Agents and automation                     $0.00
   7  Host AI apps                              $0.00
-  8  Gateways and routers                      $0.00
+  9  Gateways and routers                      $0.00
 ----------------------------------------------------
-291  项服务，均有来源
+292  项服务，均有来源
 280  已人工核验
 合计                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-23
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 291 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 292 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -480,7 +480,7 @@ npm install -g 9routerx && 9routerx
 
 ## 网关与路由
 
-将多个免费额度合并到一个端点的开源工具，按字母排序。 8 项服务，8 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/gateways/).
+将多个免费额度合并到一个端点的开源工具，按字母排序。 9 项服务，8 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/gateways/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
@@ -492,6 +492,7 @@ npm install -g 9routerx && 9routerx
 | [Manifest](https://awesome-free-ai.yanstd.dev/s/manifest/) | Open-source, self-hosted LLM gateway with 700+ models behind one endpoint. | MIT | 2026-12-22 |
 | [OmniRoute](https://awesome-free-ai.yanstd.dev/s/omniroute/) | Full-stack AI gateway with a large provider catalog, many of them free. | MIT | 2026-12-16 |
 | [Portkey AI Gateway](https://awesome-free-ai.yanstd.dev/s/portkey-gateway/) | Open-source routing and guardrails gateway. | MIT | 2026-12-16 |
+| [ai-panel](https://awesome-free-ai.yanstd.dev/s/ai-panel/) | Open-source, self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing. | MIT | 尚未 |
 
 <a id="graveyard"></a>
 
