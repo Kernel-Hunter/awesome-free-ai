@@ -29,7 +29,7 @@ AWESOME FREE AI                           2026-12-23
  36  Coding agents and IDEs                    $0.00
  20  Image generation                          $0.00
  14  Video generation                          $0.00
- 21  Audio                                     $0.00
+ 22  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
   6  GPUs and notebooks                        $0.00
  16  Credit programs                           $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-23
   7  Host AI apps                              $0.00
  10  Gateways and routers                      $0.00
 ----------------------------------------------------
-293  项服务，均有来源
+294  项服务，均有来源
 281  已人工核验
 合计                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-23
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 293 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 294 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -318,7 +318,7 @@ npm install -g 9routerx && 9routerx
 
 ## 音频
 
-文本转语音、语音转文本、声音与音乐。 21 项服务，20 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/audio/).
+文本转语音、语音转文本、声音与音乐。 22 项服务，20 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -342,6 +342,7 @@ npm install -g 9routerx && 9routerx
 | [Suno](https://awesome-free-ai.yanstd.dev/s/suno/) | Daily free credits for full songs with vocals; downloads are capped and non-commercial. | 50 song credits/day | 未说明 | 2026-12-16 |
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | 未说明 | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | 未公布 |  | 2026-12-16 |
+| [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | macOS 与 Windows 桌面端免费语音输入与每日 200 AI 积分（Free 套餐 $0 起步）。 | 200 AI credits/day | 未说明 | 尚未 |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | 未公布 |  | 尚未 |
 
 <a id="embeddings-rag"></a>

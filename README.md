@@ -29,7 +29,7 @@ AWESOME FREE AI                           2026-12-23
  36  Coding agents and IDEs                    $0.00
  20  Image generation                          $0.00
  14  Video generation                          $0.00
- 21  Audio                                     $0.00
+ 22  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
   6  GPUs and notebooks                        $0.00
  16  Credit programs                           $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-23
   7  Host AI apps                              $0.00
  10  Gateways and routers                      $0.00
 ----------------------------------------------------
-293  services, each with a source
+294  services, each with a source
 281  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 293 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 294 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -318,7 +318,7 @@ Daily or monthly free video credits, one-time trials, and open models. 14 servic
 
 ## Audio
 
-Text-to-speech, speech-to-text, voice and music. 21 services. 20 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-speech, speech-to-text, voice and music. 22 services. 20 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -342,6 +342,7 @@ Text-to-speech, speech-to-text, voice and music. 21 services. 20 verified by a p
 | [Suno](https://awesome-free-ai.yanstd.dev/s/suno/) | Daily free credits for full songs with vocals; downloads are capped and non-commercial. | 50 song credits/day | not stated | 2026-12-16 |
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | not stated | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | not published |  | 2026-12-16 |
+| [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | not stated | not yet |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | not published |  | not yet |
 
 <a id="embeddings-rag"></a>

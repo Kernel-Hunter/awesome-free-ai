@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 293 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-23.
+> Curated, machine-readable list of free AI services: 294 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-23.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -227,6 +227,7 @@
 - [Suno](https://awesome-free-ai.yanstd.dev/s/suno/): Daily free credits for full songs with vocals; downloads are capped and non-commercial. Limits: 50 song credits/day. Verified 2026-12-16.
 - [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/): Free online text-to-speech tool with a weekly character allowance. Limits: 20,000 characters per week; some voices are unlimited. Verified 2026-12-16.
 - [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/): Open-source speech recognition model to run locally. Verified 2026-12-16.
+- [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/): Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). Limits: 200 AI credits/day. Not verified yet.
 - [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/): Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. Not verified yet.
 
 ## Free embedding APIs and vector databases
