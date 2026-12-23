@@ -34,11 +34,11 @@ AWESOME FREE AI                           2026-12-23
   6  GPU dan notebook                          $0.00
  16  Program kredit                            $0.00
  11  Jalankan model lokal                      $0.00
- 23  Agent dan otomasi                         $0.00
+ 24  Agent dan otomasi                         $0.00
   7  Hosting aplikasi AI                       $0.00
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
-294  layanan, semuanya bersumber
+295  layanan, semuanya bersumber
 281  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 294 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 295 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -433,7 +433,7 @@ Tool gratis untuk menjalankan model terbuka di mesin sendiri. 11 layanan. 11 div
 
 ## Agent dan otomasi
 
-Builder open-source untuk agent dan alur kerja AI. 23 layanan. 22 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
+Builder open-source untuk agent dan alur kerja AI. 24 layanan. 22 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -459,6 +459,7 @@ Builder open-source untuk agent dan alur kerja AI. 23 layanan. 22 diverifikasi m
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
+| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | belum |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | belum |
 
 <a id="hosting"></a>

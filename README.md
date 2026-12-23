@@ -34,11 +34,11 @@ AWESOME FREE AI                           2026-12-23
   6  GPUs and notebooks                        $0.00
  16  Credit programs                           $0.00
  11  Run models locally                        $0.00
- 23  Agents and automation                     $0.00
+ 24  Agents and automation                     $0.00
   7  Host AI apps                              $0.00
  10  Gateways and routers                      $0.00
 ----------------------------------------------------
-294  services, each with a source
+295  services, each with a source
 281  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 294 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 295 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -433,7 +433,7 @@ Free tools to run open models on your own machine. 11 services. 11 verified by a
 
 ## Agents and automation
 
-Open-source builders for agents and AI workflows. 23 services. 22 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/agents/).
+Open-source builders for agents and AI workflows. 24 services. 22 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Service | What's free | License | Checked |
 | --- | --- | --- | --- |
@@ -459,6 +459,7 @@ Open-source builders for agents and AI workflows. 23 services. 22 verified by a 
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
+| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | not yet |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | not yet |
 
 <a id="hosting"></a>

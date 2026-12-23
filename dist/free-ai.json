@@ -6,7 +6,7 @@
   "updated": "2026-12-23",
   "bot_checked_at": "2026-12-23T07:14:05.253Z",
   "counts": {
-    "total": 294,
+    "total": 295,
     "verified": 281,
     "by_category": {
       "llm-api": 96,
@@ -19,7 +19,7 @@
       "gpu-notebooks": 6,
       "credits": 16,
       "local": 11,
-      "agents": 23,
+      "agents": 24,
       "hosting": 7,
       "gateways": 10
     }
@@ -12188,6 +12188,44 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-23T07:13:10.459Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/xfeedapi/"
+    },
+    {
+      "id": "mooncatcher-wire",
+      "name": "Mooncatcher Wire",
+      "category": "agents",
+      "url": "https://www.mooncatcherwire.com/agents/",
+      "summary": "Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed.",
+      "free_type": "permanent",
+      "limits": "30 requests/minute, 1,000 requests/day per IP",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "api": {
+        "openai_compatible": false,
+        "base_url": "https://www.mooncatcherwire.com/mcp",
+        "keyless": true,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.mooncatcherwire.com/agents/",
+          "quote": "30 requests a minute, per IP 1,000 requests a day, per IP",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/"
     },
     {
       "id": "orkas",
