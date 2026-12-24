@@ -22,7 +22,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 ## Struknya
 
 ```text
-AWESOME FREE AI                           2026-12-23
+AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
@@ -544,4 +544,4 @@ Jangan menyalahgunakan free tier, nanti provider menghapusnya. Batas sering beru
 
 Data: [CC0-1.0](data/LICENSE). Kode: [MIT](LICENSE).
 
-<sub>Diperbarui: 2026-12-23</sub>
+<sub>Diperbarui: 2026-12-24</sub>

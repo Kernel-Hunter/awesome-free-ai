@@ -22,7 +22,7 @@
 ## 收据
 
 ```text
-AWESOME FREE AI                           2026-12-23
+AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
@@ -544,4 +544,4 @@ npm install -g 9routerx && 9routerx
 
 数据：[CC0-1.0](data/LICENSE)。代码：[MIT](LICENSE)。
 
-<sub>更新于: 2026-12-23</sub>
+<sub>更新于: 2026-12-24</sub>
