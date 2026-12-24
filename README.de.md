@@ -22,7 +22,7 @@ Jeder kostenlose KI-Dienst in einer Liste: kostenlose LLM-APIs, KI-Chat-Apps, Co
 ## Der Beleg
 
 ```text
-AWESOME FREE AI                           2026-12-23
+AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  LLM-APIs                                  $0.00
  18  Chat-Apps                                 $0.00
@@ -544,4 +544,4 @@ Bitte missbrauche kostenlose Kontingente nicht, sonst entfernen Anbieter sie. Li
 
 Daten: [CC0-1.0](data/LICENSE). Code: [MIT](LICENSE).
 
-<sub>Aktualisiert: 2026-12-23</sub>
+<sub>Aktualisiert: 2026-12-24</sub>
