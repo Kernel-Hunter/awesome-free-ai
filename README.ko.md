@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  LLM API                                   $0.00
- 19  채팅 앱                                   $0.00
+ 20  채팅 앱                                   $0.00
  36  코딩 에이전트와 IDE                       $0.00
  22  이미지 생성                               $0.00
  14  비디오 생성                               $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-24
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-298  개 서비스, 모두 출처 있음
+299  개 서비스, 모두 출처 있음
 282  사람이 확인함
 합계                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 298개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 299개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -194,7 +194,7 @@ npm install -g 9routerx && 9routerx
 
 ## 채팅 앱
 
-브라우저나 휴대폰에서 쓰는 무료 AI 어시스턴트. 19개 서비스. 18개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/chat/).
+브라우저나 휴대폰에서 쓰는 무료 AI 어시스턴트. 20개 서비스. 18개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
@@ -216,6 +216,7 @@ npm install -g 9routerx && 9routerx
 | [Poe](https://awesome-free-ai.yanstd.dev/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | 미기재 | 2026-12-16 |
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | Free Qwen assistant with chat, search, image and video generation. | 미공개 | 미기재 | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | 가입 불필요 | 2026-12-16 |
+| [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC | 카드 불필요 | 아직 |
 | [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. | Your limit refreshes every 5 hours until you reach your weekly limit. | 미기재 | 중단 |
 
 <a id="coding"></a>

@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  大模型 API                                $0.00
- 19  聊天应用                                  $0.00
+ 20  聊天应用                                  $0.00
  36  编程智能体与 IDE                          $0.00
  22  图像生成                                  $0.00
  14  视频生成                                  $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-24
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-298  项服务，均有来源
+299  项服务，均有来源
 282  已人工核验
 合计                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 298 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 299 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -194,7 +194,7 @@ npm install -g 9routerx && 9routerx
 
 ## 聊天应用
 
-可在浏览器或手机上免费使用的 AI 助手。 19 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
+可在浏览器或手机上免费使用的 AI 助手。 20 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -216,6 +216,7 @@ npm install -g 9routerx && 9routerx
 | [Poe](https://awesome-free-ai.yanstd.dev/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | 未说明 | 2026-12-16 |
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | 免费 Qwen 助手，支持对话、搜索、图像和视频生成。 | 未公布 | 未说明 | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | 无需注册 | 2026-12-16 |
+| [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC | 无需银行卡 | 尚未 |
 | [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | 免费 Gemini 助手，可使用 Gemini、部分功能及 15 GB 云存储。 | Your limit refreshes every 5 hours until you reach your weekly limit. | 未说明 | 不可用 |
 
 <a id="coding"></a>
