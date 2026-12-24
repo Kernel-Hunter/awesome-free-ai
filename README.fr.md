@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-24
  96  API LLM                                   $0.00
  19  Applications de chat                      $0.00
  36  Agents de code et IDE                     $0.00
- 20  Génération d'images                       $0.00
+ 21  Génération d'images                       $0.00
  14  Génération de vidéos                      $0.00
  22  Audio                                     $0.00
  15  Embeddings et RAG                         $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-24
   7  Héberger des apps IA                      $0.00
  10  Passerelles et routeurs                   $0.00
 ----------------------------------------------------
-296  services, chacun avec une source
+297  services, chacun avec une source
 282  vérifiés par une personne
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Chercher sur le site
 
-Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 296 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
+Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 297 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Recherche de « video » sur le site Awesome Free AI, puis ouverture de la catégorie agents de code" width="100%"></a>
 
@@ -267,7 +267,7 @@ Assistants IA gratuits à utiliser dans le navigateur ou sur le téléphone. 19 
 
 ## Génération d'images
 
-Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur votre propre GPU. 20 services. 17 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/image/).
+Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur votre propre GPU. 21 services. 17 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Service | Ce qui est gratuit | Limites | Prérequis | Vérifié |
 | --- | --- | --- | --- | --- |
@@ -288,6 +288,7 @@ Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur v
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | non précisé | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | non précisé | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | non publié |  | 2026-12-16 |
+| [cv.cm AI Image Generator](https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/) | Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark. | No daily limit; 384 px images, optional AI upscale to 768 or 1536 px | sans inscription, Browser with WebGPU; the first run downloads about 1.5 GB of model files | pas encore |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | sans carte | pas encore |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour | sans inscription | pas encore |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | non précisé | indisponible |

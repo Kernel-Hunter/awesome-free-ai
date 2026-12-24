@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-24
  96  大模型 API                                $0.00
  19  聊天应用                                  $0.00
  36  编程智能体与 IDE                          $0.00
- 20  图像生成                                  $0.00
+ 21  图像生成                                  $0.00
  14  视频生成                                  $0.00
  22  音频                                      $0.00
  15  向量与 RAG                                $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-24
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-296  项服务，均有来源
+297  项服务，均有来源
 282  已人工核验
 合计                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 296 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 297 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -267,7 +267,7 @@ npm install -g 9routerx && 9routerx
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 20 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 21 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -288,6 +288,7 @@ npm install -g 9routerx && 9routerx
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | 未说明 | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | 未说明 | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
+| [cv.cm AI Image Generator](https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/) | Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark. | No daily limit; 384 px images, optional AI upscale to 768 or 1536 px | 无需注册, Browser with WebGPU; the first run downloads about 1.5 GB of model files | 尚未 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | 无需银行卡 | 尚未 |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour | 无需注册 | 尚未 |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |

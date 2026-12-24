@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-24
  96  LLM API                                   $0.00
  19  चैट ऐप                                     $0.00
  36  कोडिंग एजेंट और IDE                          $0.00
- 20  इमेज जनरेशन                                 $0.00
+ 21  इमेज जनरेशन                                 $0.00
  14  वीडियो जनरेशन                              $0.00
  22  ऑडियो                                     $0.00
  15  एम्बेडिंग और RAG                             $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-24
   7  AI ऐप होस्ट करें                             $0.00
  10  गेटवे और राउटर                              $0.00
 ----------------------------------------------------
-296  सेवाएँ, हर एक स्रोत के साथ
+297  सेवाएँ, हर एक स्रोत के साथ
 282  इंसान द्वारा सत्यापित
 कुल                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## वेबसाइट पर खोजें
 
-[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 296 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
+[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 297 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI वेबसाइट पर video खोजना, फिर कोडिंग एजेंट श्रेणी खोलना" width="100%"></a>
 
@@ -267,7 +267,7 @@ npm install -g 9routerx && 9routerx
 
 ## इमेज जनरेशन
 
-ब्राउज़र, API या अपने GPU पर मुफ़्त में इमेज बनाएँ और संपादित करें. 20 सेवाएँ. 17 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/image/).
+ब्राउज़र, API या अपने GPU पर मुफ़्त में इमेज बनाएँ और संपादित करें. 21 सेवाएँ. 17 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | सेवा | क्या मुफ़्त है | सीमाएँ | ज़रूरतें | जाँचा |
 | --- | --- | --- | --- | --- |
@@ -288,6 +288,7 @@ npm install -g 9routerx && 9routerx
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | नहीं बताया | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | नहीं बताया | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | प्रकाशित नहीं |  | 2026-12-16 |
+| [cv.cm AI Image Generator](https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/) | Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark. | No daily limit; 384 px images, optional AI upscale to 768 or 1536 px | साइनअप नहीं, Browser with WebGPU; the first run downloads about 1.5 GB of model files | अभी नहीं |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | कार्ड नहीं | अभी नहीं |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour | साइनअप नहीं | अभी नहीं |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | नहीं बताया | डाउन |

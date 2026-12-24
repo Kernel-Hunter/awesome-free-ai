@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-24
  96  API LLM                                   $0.00
  19  Чаты                                      $0.00
  36  Агенты для кода и IDE                     $0.00
- 20  Генерация изображений                     $0.00
+ 21  Генерация изображений                     $0.00
  14  Генерация видео                           $0.00
  22  Аудио                                     $0.00
  15  Эмбеддинги и RAG                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-24
   7  Хостинг ИИ-приложений                     $0.00
  10  Шлюзы и роутеры                           $0.00
 ----------------------------------------------------
-296  сервисов, у каждого есть источник
+297  сервисов, у каждого есть источник
 282  проверено человеком
 ИТОГО                                          $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## Искать на сайте
 
-На [сайте](https://awesome-free-ai.yanstd.dev/) все 296 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
+На [сайте](https://awesome-free-ai.yanstd.dev/) все 297 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Поиск video на сайте Awesome Free AI и открытие категории агентов для кода" width="100%"></a>
 
@@ -267,7 +267,7 @@ npm install -g 9routerx && 9routerx
 
 ## Генерация изображений
 
-Создавайте и редактируйте изображения бесплатно в браузере, через API или на своей GPU. 20 сервисов. 17 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/image/).
+Создавайте и редактируйте изображения бесплатно в браузере, через API или на своей GPU. 21 сервисов. 17 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Сервис | Что бесплатно | Лимиты | Требования | Проверено |
 | --- | --- | --- | --- | --- |
@@ -288,6 +288,7 @@ npm install -g 9routerx && 9routerx
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | не указано | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | не указано | 2026-12-19 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | не опубликовано |  | 2026-12-16 |
+| [cv.cm AI Image Generator](https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/) | Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark. | No daily limit; 384 px images, optional AI upscale to 768 or 1536 px | без регистрации, Browser with WebGPU; the first run downloads about 1.5 GB of model files | ещё нет |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | без карты | ещё нет |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour | без регистрации | ещё нет |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | не указано | недоступно |
